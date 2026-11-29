@@ -137,10 +137,13 @@ Excel . Power BI
 **FILES**:
 
 #### EXCEL
- []()
+![repeatpurchaserawdataset](repeatpurchaserawdatasetcopy.xlsx)
 
 #### SQL
-[]()
+![REPEATEDPURCHASESQA](REPEATEDPURCHASESQA.sql)
+
+#### Power BI DASHBOARD
+![]()
 
 
 #### Description
@@ -247,6 +250,9 @@ Prepare the raw repeat-purchase dataset for reliable analysis by identifying inc
 
 
 #### Results
+
+
+
 
 
 ### Business Recommendations
