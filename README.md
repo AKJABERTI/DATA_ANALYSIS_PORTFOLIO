@@ -37,14 +37,14 @@ Graduated: 2024
 
 - SQL: Joins, CTEs, Aggregations, Window Functions
 
-- Power BI: Data Modelling, DAX, Interactive Dashboards
+- Power BI: Interactive Dashboards
 - Power Query: Data Transformation and Cleaning
 
  ### 🎯 Current level
 
 - Improving SQL querying and analytical skills.
 - Building business-focused data analytics projects.
-- Developing interactive Power BI dashboards.
+- Developing Data modeling , DAX and interactive Power BI dashboards.
 
 # Projects
 ### In this section I will list data analytics projects briefly describing the technology stack used to solve cases 
