@@ -64,7 +64,7 @@ Graduated: 2024
 **FILES**:
 
 #### EXCEL
-[RAW/CLEANED DATASET](retail_data_analyst_first_jobPROJECT.xlsx)
+[RAW/CLEANED DATASET](finalproject1.xlsx)
 
 #### POWER BI
 [RETAIL_SALES_ANALYSIS](RETAIL_SALES_ANALYSIS.pbix)
@@ -81,7 +81,7 @@ Transform messy retail sales data into a reliable dataset ready for analysis.
 5. Validate quantities, prices and sales amounts.
 6. Prepare a clean dataset for business analysis.
    
-Business question:
+**Business question**:
 
 - Are there missing or inconsistent sales records?
 - Are sales dates valid and reliable?
