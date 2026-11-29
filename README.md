@@ -17,8 +17,7 @@ I'm developing practical skills in data cleaning, analysis, and visualization th
    
 
 4. [Projects](#projects)
-
-   
+ 
 
 5. [Contact](#contact)
 
@@ -137,10 +136,10 @@ Excel . Power BI
 **FILES**:
 
 #### EXCEL
-![repeatpurchaserawdataset](repeatpurchaserawdatasetcopy.xlsx)
+[repeatpurchaserawdataset](repeatpurchaserawdatasetcopy.xlsx)
 
 #### SQL
-![REPEATEDPURCHASESQA](REPEATEDPURCHASESQA.sql)
+[REPEATEDPURCHASESQA](REPEATEDPURCHASESQA.sql)
 
 #### Power BI DASHBOARD
 ![]()
