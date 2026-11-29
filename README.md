@@ -16,10 +16,10 @@ I'm developing practical skills in data cleaning, analysis, and visualization th
 2. [Education](#education)
    
 
-4. [Projects](#projects)
+3. [Projects](#projects)
  
 
-5. [Contact](#contact)
+4. [Contact](#contact)
 
 ### Education
 
@@ -37,7 +37,7 @@ Graduated: 2024
 
 - SQL: Joins, CTEs, Aggregations, Window Functions
 
-- Power BI: Power BI: Interactive dashboards
+- Power BI: Interactive dashboards
             Currently developing: Data modeling and DAX
   
 - Power Query: Data Transformation and Cleaning
@@ -46,7 +46,8 @@ Graduated: 2024
 
 - Improving SQL querying and analytical skills.
 - Building business-focused data analytics projects.
-- Building interactive Power BI dashboards and developing my data modeling and DAX skills.
+- Continuing to develop my data modeling and DAX skills.
+
 # Projects
 ### In this section I will list data analytics projects briefly describing the technology stack used to solve cases 
 
@@ -84,10 +85,7 @@ Transform messy retail sales data into a reliable dataset ready for analysis.
    
 **Business question**:
 
-- Are there missing or inconsistent sales records?
-- Are sales dates valid and reliable?
-- Are product quantities and prices accurate?
-- Can the dataset be trusted for reporting?
+Which products, cities, and sales channels generated the most revenue? How did revenue change over time?
   
 #### Skills Required 
 Data Cleaning, Formulas, PivotTables , PivotCharts , Power BI dashboard
@@ -220,29 +218,7 @@ Prepare the raw repeat-purchase dataset for reliable analysis by identifying inc
 
 **SQL business question**
 
-1. How many unique customers and orders are there?
-
-2. How many purchases did each customer make?
-
-3. Who are the repeat customers?
-
-4. What percentage of customers return?
-
-5. How much revenue does each customer generate?
-
-6. What percentage of revenue comes from returning customers?
-
-7. Which products generate the most revenue?
-
-8. Which city has the highest revenue?
-
-9. What was each customer's first purchase?
-
-10. How many days pass between consecutive purchases?
-
-11. How do customers rank by total spending?
-
-12. What is the cumulative spending for each customer?
+How many customers made repeat purchases, how much revenue did they generate, and which products were popular with returning customers?
 
 #### Skills Required 
 Data Cleaning, Formulas, Window Functions , CTE , Power BI dashboard
@@ -274,6 +250,14 @@ What I did: Cleaned and explored the data, built an interactive dashboard, and u
 1. **Customer retention:** Returning customers generate the vast majority of revenue, making customer retention a key business priority.
 
 2. **Customer conversion:** The business should investigate strategies to convert first-time buyers into repeat customers, increasing the returning customer base and encouraging long-term revenue growth.
+
+
+## Coming next: HR Analytics
+
+### An upcoming project exploring workforce trends and people data
+
+
+
 
 
 ### Contact
