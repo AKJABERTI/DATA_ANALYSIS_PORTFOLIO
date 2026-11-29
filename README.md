@@ -217,25 +217,29 @@ Prepare the raw repeat-purchase dataset for reliable analysis by identifying inc
 
 **SQL business question**
 
-1	How many unique customers are in the dataset?
+1. How many unique customers and orders are there?
 
-2	How many customers made more than one purchase?
+2. How many purchases did each customer make?
 
-3	What percentage of customers made repeat purchases?	
+3. Who are the repeat customers?
 
-4	Which customers made the most purchases?	
+4. What percentage of customers return?
 
-5	How much did each customer spend in total?	
+5. How much revenue does each customer generate?
 
-6	Which customers generated the highest revenue?	
+6. What percentage of revenue comes from returning customers?
 
-7	How much time passes between a customer's purchases?	
+7. Which products generate the most revenue?
 
-8	Which products are purchased repeatedly?	
+8. Which city has the highest revenue?
 
-9	How does purchasing behaviour differ between first-time and returning customers?	
+9. What was each customer's first purchase?
 
-10	What percentage of total revenue comes from repeat customers?
+10. How many days pass between consecutive purchases?
+
+11. How do customers rank by total spending?
+
+12. What is the cumulative spending for each customer?
 
 
 
