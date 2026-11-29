@@ -265,12 +265,7 @@ What I did: Cleaned and explored the data, built an interactive dashboard, and u
 
 ### An upcoming project exploring workforce trends and people data
 
-## RETURN ME BACK
-[BACK](#TABLES-OF-CONTENTS)
-
-
-
-
 ### Contact
-
 - Ahmedmustefa316@gmail.com
+
+[BACK](#TABLES-OF-CONTENTS)
