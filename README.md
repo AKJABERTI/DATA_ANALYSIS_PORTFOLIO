@@ -124,12 +124,12 @@ Excel . Power BI
 
 - ### Business Recommendations
  
-- #### Standing Desk revenue was much higher than Notebook Pack revenue, but revenue alone does not show whether a product is more profitable or whether the difference is driven by price or sales volume. Before making pricing or inventory decisions, management should:
+  - Standing Desk revenue was much higher than Notebook Pack revenue, but revenue alone does not show whether a product is more profitable or whether the difference is driven by price or sales volume. Before making pricing or inventory decisions, management should:
 
 1. Review profit margins by product and category. Higher revenue does not necessarily mean higher profit.
 2. Compare units sold and average selling prices to understand whether Standing Desk’s higher revenue comes from selling more units, a higher price, or both.
 3. Review inventory availability and turnover before changing stock allocation.
-4. Investigate the data quality issues—especially inconsistent dates, missing customer information, and incomplete sales records—so future comparisons are more reliable.
+4. Investigate the data quality issues. Especially inconsistent dates, missing customer information, and incomplete sales records. So future comparisons are more reliable.
 
 ## Repeat Purchase Analysis
 
@@ -197,13 +197,21 @@ Analyzing customer repeat purchasing behaviour using Excel, Power Query, and SQL
 Prepare the raw repeat-purchase dataset for reliable analysis by identifying inconsistencies, correcting data formats, investigating missing values, and documenting every transformation.
 
 1	Are there missing values in important columns?
+
 2	Are customer IDs and transaction IDs consistently formatted?
+
 3	Are purchase dates stored in a consistent date format?
+
 4	Are there duplicate transaction records?
+
 5	Are product names and categories consistent?
+
 6	Are quantities and prices valid?
+
 7	Are there any unusual or potentially invalid records?
+
 8	Can the dataset be prepared for SQL analysis without losing important information?
+
 
 **Documentation Requirements**:
 
